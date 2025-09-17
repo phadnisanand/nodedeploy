@@ -5,7 +5,7 @@ const Tutorial = db.tutorials;
 exports.create = (req, res) => {
   // Validate request
   if (!req.body.title) {
-    res.status(400).send({ message: "Anand Content can not be empty!" });
+    res.status(400).send({ message: "Priya Content can not be empty!" });
     return;
   }
 
@@ -80,7 +80,7 @@ exports.update = (req, res) => {
         res.status(404).send({
           message: `Cannot update Tutorial with id=${id}. Maybe Tutorial was not found!`
         });
-      } else res.send({ message: "Anand Tutorial was updated successfully." });
+      } else res.send({ message: "Priya Tutorial was updated successfully." });
     })
     .catch(err => {
       res.status(500).send({
